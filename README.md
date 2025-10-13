@@ -7,7 +7,7 @@ A collection of scripts for Mikrotik devices.
 A script to update the device certificate for the www-ssl service.
 
 ```sh
-Usage: uptcert.sh <config> <key> <certificate>
+Usage: cert-update.sh <config> <key> <certificate>
 The certificate filename should be <fqdn>.crt
 ```
 
