@@ -2,6 +2,16 @@
 
 A collection of scripts for Mikrotik devices.
 
+## Configuration
+
+Create a config file for each device:
+
+```sh
+HOST=device1
+USER=admin
+PASS=<password>
+```
+
 ## cert-update.sh
 
 A script to update the device certificate for the www-ssl service.
@@ -11,10 +21,10 @@ Usage: cert-update.sh <config> <key> <certificate>
 The certificate filename should be <fqdn>.crt
 ```
 
-Create a config file for each device:
+## config-export.sh
+
+A script to export the device configuration.
 
 ```sh
-HOST=device1
-USER=admin
-PASS=<password>
+Usage: config-export.sh <config> <filename>
 ```
