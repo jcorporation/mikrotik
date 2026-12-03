@@ -42,10 +42,7 @@ then
 fi
 
 echo -n "Downloading config"
-if [ -f "$FILENAME" ]
-then
-    mv -f "$FILENAME" "$FILENAME.bak"
-fi
+rm  -f "$FILENAME"
 
 OFFSET=0
 CHUNK_SIZE=32768
